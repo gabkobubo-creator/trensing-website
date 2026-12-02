@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#A0B9E6" stroke-opacity=".07" stroke-width="1"/></pattern>
+    <pattern id="h" width="48" height="48" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="24" height="48" fill="#EDB935"/><rect x="24" width="24" height="48" fill="#0B1B36"/></pattern>
+    <radialGradient id="r" cx="85%" cy="0%" r="70%"><stop offset="0" stop-color="#EDB935" stop-opacity=".14"/><stop offset="1" stop-color="#EDB935" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#0B1B36"/>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <rect width="1200" height="630" fill="url(#r)"/>
+  <g transform="translate(80 80)"><rect width="56" height="56" fill="#EDB935"/><path d="M56 21L21 56H56Z" fill="#0B1B36"/></g>
+  <text x="160" y="124" font-family="Arial Black, Helvetica, Arial, sans-serif" font-weight="900" font-size="58" letter-spacing="10" fill="#EEF2F8">TRENSING</text>
+  <text x="80" y="330" font-family="Arial Black, Helvetica, Arial, sans-serif" font-weight="900" font-size="104" letter-spacing="-2" fill="#EEF2F8">Búrame. Kopeme.</text>
+  <text x="80" y="446" font-family="Arial Black, Helvetica, Arial, sans-serif" font-weight="900" font-size="104" letter-spacing="-2" fill="#EDB935">Staviame.</text>
+  <text x="80" y="520" font-family="Menlo, Courier New, monospace" font-size="26" letter-spacing="5" fill="#94A3BC">BÚRACIE · ZEMNÉ · STAVEBNÉ PRÁCE</text>
+  <rect y="582" width="1200" height="48" fill="url(#h)"/>
+  <rect y="578" width="1200" height="4" fill="#EDB935"/>
+</svg>

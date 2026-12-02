@@ -1,0 +1,2 @@
+/* DELETE the <link> to this file from every page before launch: it underlines placeholder text (class="ph"). */
+.ph{text-decoration:underline dashed var(--accent); text-decoration-thickness:1px; text-underline-offset:4px}
