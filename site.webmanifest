@@ -3,13 +3,13 @@
   "short_name": "Trensing",
   "description": "Búracie, zemné a stavebné práce",
   "lang": "sk",
-  "start_url": "/",
+  "start_url": "./",
   "display": "browser",
   "theme_color": "#0C1A36",
   "background_color": "#0B1B36",
   "icons": [
-    { "src": "/assets/favicon.svg", "sizes": "any", "type": "image/svg+xml" },
-    { "src": "/assets/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
-    { "src": "/assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+    { "src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "assets/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
   ]
 }
